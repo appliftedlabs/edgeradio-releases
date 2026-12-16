@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-12-16",
+  "test": true,
   "latest": { "version": "1.0.1" },
   "notice": null,
   "removals": { "ids": [], "hosts": [] }
